@@ -1,0 +1,7 @@
+STUDIO LAS — PRYWATNY PROTOTYP
+
+1. Rozpakuj całe archiwum ZIP do jednego folderu.
+2. Otwórz index.html w Edge lub Chrome.
+3. Opcjonalnie otwórz mobile.html, aby zobaczyć podgląd telefonu.
+
+Działa lokalnie, bez logowania. Nie rozpakowuj pojedynczych plików.
